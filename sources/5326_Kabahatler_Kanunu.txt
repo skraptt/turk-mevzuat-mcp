@@ -616,7 +616,7 @@ Madde 43/C- (Ek:8/8/2026-7593/8 md.)
 
 (1) Her ne ad altında olursa olsun, 10/7/1953 tarihli ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun kapsamı dışında kalan her tür bıçak ile diğer kesici, delici veya bereleyici aletlerin;
 
-a) 11/9/1981 tarihli ve 2521 sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanuna göre ruhsatlandırılan yerler ile ilgili yönetmeliğe göre ruhsatlandırılan işyerleri dışında satışı ve sergilenmesi,[11]
+a) 11/9/1981 tarihli ve 2521 sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanuna göre ruhsatlandırılan yerler ile ilgili yönetmeliğe göre ruhsatlandırılan işyerleri dışında satışı ve sergilenmesi,
 
 b) Onsekiz yaşından küçük çocuklara satılması ve çocuklar tarafından satın alınması veya taşınması,
 
@@ -642,7 +642,7 @@ Ek Madde 1- (Ek: 11/5/2005-5348/5 md.)
 
  
 
-Geçici Madde 1- (1) Bu Kanunda ve 1 Haziran 2005 tarihinden sonra yürürlüğe giren diğer kanunlardaki idarî para cezaları ile ilgili olarak geçen "Türk Lirası" ibaresi karşılığında, uygulamada, 28.1.2004 tarihli ve 5083 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanun hükümlerine göre ülkede tedavülde bulunan para "Yeni Türk Lirası" olarak adlandırıldığı sürece bu ibare kullanılır.[12]
+Geçici Madde 1- (1) Bu Kanunda ve 1 Haziran 2005 tarihinden sonra yürürlüğe giren diğer kanunlardaki idarî para cezaları ile ilgili olarak geçen "Türk Lirası" ibaresi karşılığında, uygulamada, 28.1.2004 tarihli ve 5083 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanun hükümlerine göre ülkede tedavülde bulunan para "Yeni Türk Lirası" olarak adlandırıldığı sürece bu ibare kullanılır.[11]
 
  
 
@@ -656,7 +656,7 @@ Geçici Madde 3- (1) Daha önce verilmiş olan idarî para cezasına ilişkin ka
 
 Yürürlük
 
-Madde 44- (1) Bu Kanun 1 Haziran 2005 tarihinde yürürlüğe girer.[13]
+Madde 44- (1) Bu Kanun 1 Haziran 2005 tarihinde yürürlüğe girer.[12]
 
  
 
@@ -816,8 +816,6 @@ Anayasa Mahkemesinin 18/1/2024 Tarihli ve E: 2021/28, K: 2024/11 Sayılı Karar�
 
 [10] 28/3/2023  tarihli ve 7445 sayılı Kanunun 26 ncı maddesiyle bu fıkrada yer alan  “bir özel hukuk tüzel kişisinin” ibaresi “bir tüzel kişinin” şeklinde değiştirilmiştir.
 
-[11] Bu bent 1/12/2026 tarihinde yürürlüğe girecektir.
+[11] 6/12/2006 tarihli ve 5560 sayılı Kanunun 36 ncı maddesiyle bu maddede yer alan "Bu Kanunda" ibaresinden sonra gelmek üzere "ve 1 Haziran 2005 tarihinden sonra yürürlüğe giren diğer kanunlardaki idarî para cezaları ile ilgili olarak" ibaresi eklenmiştir.
 
-[12] 6/12/2006 tarihli ve 5560 sayılı Kanunun 36 ncı maddesiyle bu maddede yer alan "Bu Kanunda" ibaresinden sonra gelmek üzere "ve 1 Haziran 2005 tarihinden sonra yürürlüğe giren diğer kanunlardaki idarî para cezaları ile ilgili olarak" ibaresi eklenmiştir.
-
-[13] Bu maddede yer alan "1 Nisan 2005“ ibaresi, 31/3/2005 tarihli ve 5328 sayılı Kanunun Geçici 1 inci maddesiyle "1 Haziran 2005“ şeklinde değiştirilmiştir.
+[12] Bu maddede yer alan "1 Nisan 2005“ ibaresi, 31/3/2005 tarihli ve 5328 sayılı Kanunun Geçici 1 inci maddesiyle "1 Haziran 2005“ şeklinde değiştirilmiştir.
